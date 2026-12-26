@@ -1127,3 +1127,14 @@ body {
 /* Modal: el loop animado merece espacio */
 .modal-img { width: min(300px, 62vw); height: min(300px, 62vw); filter: none; }
 .hero-mon--f { width: 48%; left: -2%; bottom: -8%; }
+
+/* Celular: el logo y los tres botones de la cabecera caben sin desplazamiento horizontal */
+@media (max-width: 480px) {
+  .header { padding-inline: 1rem; }
+  .header-container { gap: 0.75rem; }
+  .header-actions { gap: 0.4rem; }
+  .btn-action { padding-inline: 0.6rem; }
+}
+@media (max-width: 380px) {
+  .brand-logo { height: 34px; }
+}
